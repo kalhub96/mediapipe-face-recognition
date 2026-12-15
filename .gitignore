@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Ignore large model weights (downloaded via setup.sh)
+models/*.tflite
+models/*.onnx
+
+# Ignore personal biometric dataset images
+dataset/*
+!dataset/.gitkeep
+!dataset/Violet/
+dataset/Violet/*
+!dataset/Violet/.gitkeep
